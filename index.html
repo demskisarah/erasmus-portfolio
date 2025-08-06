@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sarah Demski – Erasmus+ Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-papnmH4Y41snwZ2HgZ9FMqhw7m+N+5TuTqDGB+4E1Uh4NpChTLM2kftW1PiJ8vLZhjHdfdLw9UwEDRjAo7GzAQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Times New Roman', serif;
+      background-color: #f5f0eb;
+      color: #222;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      background-color: #f5f0eb;
+      padding: 1.5rem;
+      font-weight: 600;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #111;
+      font-size: 1rem;
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 1.5rem;
+      max-width: 800px;
+      margin: 2rem auto;
+      background-color: white;
+      border-radius: 16px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .hero-text {
+      flex: 1;
+      min-width: 280px;
+    }
+
+    .hero-text h1 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      margin-bottom: 2rem;
+    }
+
+    .socials a {
+      margin-right: 1rem;
+      font-size: 1.4rem;
+      color: #111;
+      text-decoration: none;
+    }
+
+    .buttons {
+      margin-top: 2rem;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin-right: 1rem;
+      padding: 0.6rem 1.2rem;
+      background-color: #4e342e;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    .hero-img {
+      flex: 1;
+      min-width: 280px;
+      text-align: right;
+    }
+
+    .hero-img img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 12px;
+    }
+
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+      .hero-img {
+        text-align: center;
+        margin-top: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#about">About</a>
+    
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Sarah Demski</h1>
+    <p>I’m a 19-year-old IT apprentice from Berlin, currently training in system integration. I enjoy working with users and helping solve day-to-day technical issues.</p>
+    <div class="socials" style="display: flex; align-items: center; gap: 1.5rem; font-size: 1.2rem;">
+      <a href="https://www.instagram.com/saviues/" target="_blank">
+        <img src="https://img.icons8.com/?size=100&id=85154&format=png&color=000000" alt="Instagram" style="width: 24px; height: 24px;">
+      </a>
+      <a href="mailto:sarahdemskisd13@gmail.com">
+        <img src="https://img.icons8.com/?size=100&id=60688&format=png&color=000000" alt="Email" style="width: 24px; height: 24px;">
+      </a>
+      <a href="tel:+491776757632">
+        <img src="https://img.icons8.com/?size=100&id=87192&format=png&color=000000" alt="Phone" style="width: 24px; height: 24px;">
+      </a>
+    </div>
+    <div class="buttons">
+      <a href="Demski_Sarah_LOM.pdf" target="_blank">Letter of Motivation</a>
+    </div>
+  </div>
+  <div class="hero-img">
+    <img src="your-photo.jpg" alt="Sarah Demski photo" />
+  </div>
+</section>
+
+  <!-- About Section -->
+  <section id="about" style="max-width: 800px; margin: 2rem auto; padding: 1.5rem; background: white; border-radius: 16px; display: none;">
+  <button onclick="hideSection()" style="margin-bottom: 1rem; background-color: #4e342e; color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer;">Back</button>
+  <h2>About Me</h2>
+  <p>
+    I’m a 19-year-old IT apprentice from Berlin with a strong interest in system integration, user support, and practical learning through Erasmus+. I enjoy working with people and solving technical problems with real-world impact.
+  </p>
+</section>
+
+  <!-- Contact Section -->
+  <section id="contact" style="max-width: 800px; margin: 2rem auto; padding: 1.5rem; background: white; border-radius: 16px; display: none;">
+  <button onclick="hideSection()" style="margin-bottom: 1rem; background-color: #4e342e; color: white; border: none; padding: 0.5rem 1rem; border-radius: 5px; cursor: pointer;">Back</button>
+  <h2>Contact</h2>
+  <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+    <a href="mailto:sarahdemskisd13@gmail.com">
+      <img src="https://img.icons8.com/?size=100&id=60688&format=png&color=000000" alt="Email" style="width: 24px; height: 24px;">
+    </a>
+    <span style="color: #4e342e; font-weight: bold;">Email</span>
+  </div>
+  <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+    <a href="tel:+491776757632">
+      <img src="https://img.icons8.com/?size=100&id=87192&format=png&color=000000" alt="Phone" style="width: 24px; height: 24px;">
+    </a>
+    <span style="color: #4e342e; font-weight: bold;">Phone</span>
+  </div>
+  <div style="display: flex; align-items: center; gap: 0.75rem;">
+    <a href="https://www.instagram.com/saviues/" target="_blank">
+      <img src="https://img.icons8.com/?size=100&id=85154&format=png&color=000000" alt="Instagram" style="width: 24px; height: 24px;">
+    </a>
+    <span style="color: #4e342e; font-weight: bold;">Instagram</span>
+  </div>
+</section>
+
+<script>
+  const sections = ['about', 'contact'];
+
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', e => {
+      e.preventDefault();
+      const targetId = link.getAttribute('href').substring(1);
+      const section = document.getElementById(targetId);
+      if (section) {
+        sections.forEach(id => {
+          const sec = document.getElementById(id);
+          sec.style.display = 'none';
+        });
+        section.style.display = 'block';
+        window.scrollTo({ top: section.offsetTop - 60, behavior: 'smooth' });
+      }
+    });
+  });
+
+  function hideSection() {
+    sections.forEach(id => {
+      const sec = document.getElementById(id);
+      sec.style.display = 'none';
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
